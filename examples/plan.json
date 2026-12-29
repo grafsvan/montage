@@ -1,0 +1,10 @@
+{
+  "size": "9:16",
+  "fps": 30,
+  "brand": "charcho",
+  "clips": [
+    { "src": "photo-1.jpg", "duration": 2.5, "title": "ერთი ნივთი" },
+    { "src": "photo-2.jpg", "duration": 2.5, "transition": "slide", "title": "ერთი ამბავი", "move": "out" }
+  ],
+  "end": { "text": "ბათუმი", "duration": 2 }
+}
